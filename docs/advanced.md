@@ -508,7 +508,10 @@ yargs().parserConfiguration({
 ```
 
 See the [yargs-parser](https://github.com/yargs/yargs-parser#configuration) module
-for detailed documentation of this feature.
+for detailed documentation of this feature. Note that `deep-merge-config` and
+`sort-commands` are yargs-specific options (not part of yargs-parser): the former controls
+whether a config object is deep-merged with the object it extends, the latter whether
+commands are sorted in help.
 
 ## Middleware
 
