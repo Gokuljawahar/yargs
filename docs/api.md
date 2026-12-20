@@ -1591,6 +1591,7 @@ Valid `opt` keys include:
 - `defaultDescription`: string, use this description for the default value in help content, see [`default()`](#default)
 - `desc`/`describe`/`description`: string, the option description for help content, see [`describe()`](#describe)
 - `implies`: string or array of strings, require certain keys to be set, see [`implies()`](#implies)
+- `nargs`: number, specify how many arguments should be consumed for the option, see [`nargs()`](#nargs)
 - `normalize`: boolean, apply `path.normalize()` to the option, see [`normalize()`](#normalize)
 - `type`: one of the following strings
   - `'array'`: synonymous for `array: true`, see [`array()`](#array)
