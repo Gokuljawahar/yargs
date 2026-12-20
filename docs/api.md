@@ -929,7 +929,9 @@ error message when this promise rejects
 ---------
 
 Manually indicate that the program should exit, and provide context about why we
-wanted to exit. Follows the behavior set by `.exitProcess()`.
+wanted to exit. The process is only exited if `.exitProcess()` is enabled (the
+default); `err` is recorded either way. Yargs calls this method internally, e.g.
+after showing help, version or a failure message.
 
 <a name="fail"></a>.fail(fn | boolean)
 ---------
