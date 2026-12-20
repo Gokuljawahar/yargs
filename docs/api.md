@@ -385,7 +385,7 @@ completion script being outputted.
 that generates the completion scripts.
 
 `fn`: Rather than relying on yargs' default completion functionality, which
-shiver me timbers is pretty awesome, you can provide your own completion
+is pretty awesome, you can provide your own completion
 method. `fn` is called as `(current, argv)` and may return an array or a
 promise; as `(current, argv, done)`, where `done` is called with the array of
 completions; or as `(current, argv, completionFilter, done)` to build on the
