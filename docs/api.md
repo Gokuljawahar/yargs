@@ -1209,7 +1209,7 @@ I'm another middleware function
 Running myCommand!
 ```
 
-Middleware can be applied before validation by setting the second parameter to `true`. This will execute the middleware prior to validation checks, but after parsing.
+The optional second parameter, `applyBeforeValidation`, is a boolean that defaults to `false`. Middleware can be applied before validation by setting it to `true`. This will execute the middleware prior to validation checks, but after parsing.
 
 The optional third parameter, `global`, is a boolean that defaults to `true`. When `false`, the middleware is dropped when yargs resets its state (for example when entering a command), rather than being applied to every command.
 
