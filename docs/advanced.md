@@ -465,7 +465,7 @@ using the `nyc` and `babel` key respectively:
 }
 ```
 
-Yargs gives you this functionality using the [`pkgConf()`](/docs/api.md#config)
+Yargs gives you this functionality using the [`pkgConf()`](/docs/api.md#pkg-conf)
 method:
 
 ```js
@@ -478,7 +478,7 @@ const argv = yargs(hideBin(process.argv))
 
 ### Creating a Plugin Architecture
 
-Both [`pkgConf()`](/docs/api.md#config) and [`config()`](/docs/api.md#config) support
+Both [`pkgConf()`](/docs/api.md#pkg-conf) and [`config()`](/docs/api.md#config) support
 the `extends` keyword. `extends` allows you to inherit configuration from [other npm modules](https://www.npmjs.com/package/@istanbuljs/nyc-config-babel), making it
 possible to build plugin architectures similar to [Babel's presets](https://babeljs.io/docs/plugins/#presets):
 
