@@ -1347,7 +1347,7 @@ const argv = yargs(process.argv.slice(2))
 <a name="option"></a>.option(key, [opt])
 -----------------
 
-An alias of [`.options()`](#options); it accepts the same `opt` keys, including `nargs`, `normalize` and `requiresArg`.
+An alias of [`.options()`](#options); it accepts the same `opt` keys, including `group`, `nargs`, `normalize` and `requiresArg`.
 
 <a name="options"></a>.options(key, [opt])
 ------------------
