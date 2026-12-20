@@ -347,6 +347,27 @@ yargs()
   .parse(hideBin(process.argv));
 ```
 
+A command can also be provided as a `module` object, either with `.command(module)`
+or as the third argument of `.command(cmd, desc, module)`. A `module` may contain:
+
+- `command`: the command string, or an array of strings (the command and its aliases).
+- `aliases`: an array of alias strings for the command.
+- `describe` (or `desc`): the command description; `false` creates a hidden command.
+- `builder`: an options object or a function, as described above.
+- `handler`: a function executed with the parsed `argv`.
+- `deprecated`: a boolean or string marking the command as deprecated.
+- `middlewares`: an array of middleware functions.
+
+```js
+yargs().command({
+  command: 'get <url>',
+  aliases: ['fetch'],
+  describe: 'make a get HTTP request',
+  builder: yargs => yargs.positional('url', {type: 'string'}),
+  handler: argv => console.log(argv.url),
+});
+```
+
 _**Note:**_ `.parse()` should only be used at the top level, not inside a command's builder function.
 
 Please see [Advanced Topics: Commands](https://github.com/yargs/yargs/blob/main/docs/advanced.md#commands) for a thorough
