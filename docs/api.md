@@ -1506,11 +1506,12 @@ _**Note:**_ `.parse()` should only be used at the top level, not inside a comman
 Identical to `.parse()` except always returns a promise for a parsed argv
 object, regardless of whether an async builder, handler, or middleware is used.
 
-.parseSync([args], [context], [parseCallback])
+<a name="parseSync"></a>.parseSync([args], [context], [parseCallback])
 ------------
 
-Identical to `.parse()` except an exception is thrown if an asynchronous
-builder, handler, or middleware is used.
+Identical to `.parse()` (same arguments) except it always returns the parsed argv
+object synchronously, and throws a `YError` if an asynchronous builder, handler,
+or middleware is used. Use [`.parseAsync()`](#parseAsync) in that case.
 
 <a name="parsed"></a>.parsed [DEPRECATED]
 ------------
