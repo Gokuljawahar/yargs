@@ -74,7 +74,7 @@ $ ./plunder.js --ships 12 --distance 98.7
 Retreat from the xupptumblers!
 ```
 
-> Note: `hideBin` is a shorthand for `process.argv.slice(2)`. It has the benefit that it takes into account variations in some environments, e.g., [Electron](https://github.com/electron/electron/issues/4690).
+> Note: `hideBin` strips the leading binary entries from the given argv array. In standard Node apps this is equivalent to `process.argv.slice(2)`, but it also takes into account variations in some environments, e.g., bundled [Electron](https://github.com/electron/electron/issues/4690) apps, where only the first entry is removed.
 
 ### Complex Example
 
