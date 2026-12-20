@@ -1535,8 +1535,7 @@ yargs().parserConfiguration({
 });
 ```
 
-<a name="pkg-conf"></a>
-.pkgConf(key, [cwd])
+<a name="pkg-conf"></a>.pkgConf(key, [cwd])
 ------------
 
 Similar to [`config()`](#config), indicates that yargs should interpret the object from the specified key in package.json
