@@ -1594,6 +1594,7 @@ Valid `opt` keys include:
 - `nargs`: number, specify how many arguments should be consumed for the option, see [`nargs()`](#nargs)
 - `normalize`: boolean, apply `path.normalize()` to the option, see [`normalize()`](#normalize)
 - `requiresArg`: boolean, require the option be specified with a value, see [`requiresArg()`](#requiresArg)
+- `skipValidation`: boolean, skips validation if the option is present, see [`skipValidation()`](#skipValidation)
 - `type`: one of the following strings
   - `'array'`: synonymous for `array: true`, see [`array()`](#array)
   - `'boolean'`: synonymous for `boolean: true`, see [`boolean()`](#boolean)
