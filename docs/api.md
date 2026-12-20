@@ -1884,4 +1884,5 @@ Format usage output to wrap at `columns` many columns.
 By default wrap will be set to `Math.min(80, windowWidth)`. Use `.wrap(null)` to
 specify no column limit (no right-align). Use `.wrap(y.terminalWidth())` (where
 `y` is your instance of `yargs()`) to maximize the width of yargs' usage
-instructions.
+instructions. `.terminalWidth()` returns the terminal's column count, or `null`
+if it cannot be determined.
