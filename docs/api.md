@@ -1215,7 +1215,8 @@ The optional third parameter, `global`, is a boolean that defaults to `true`. Wh
 
 Middleware is passed two parameters `argv`, the current parsed options object,
 and `yargs` the yargs instance itself, which provides contextual information
-about the current state of parsing.
+about the current state of parsing. Any object (or promise of an object) returned
+by a middleware is merged into `argv`.
 
 A modified `argv` object will ultimately be what is passed to a command's
 handler function.
