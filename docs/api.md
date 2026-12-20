@@ -586,8 +586,7 @@ flag occurrences rather than `true` or `false`. Default value is thus `0`.
 .defaults(key, value, [description]) [DEPRECATED]
 ------------------------------------
 
-**Note:** The `.defaults()` alias is deprecated. It will be removed in the next
-major version. Use `.default()` instead.
+**Note:** `.defaults()` is an alias for `.default()`. Prefer `.default()`.
 
 Set `argv[key]` to `value` if no option was specified in `process.argv`.
 
