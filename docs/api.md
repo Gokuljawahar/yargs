@@ -1546,13 +1546,13 @@ yargs().parserConfiguration({
 });
 ```
 
-<a name="pkg-conf"></a>.pkgConf(key, [cwd])
+<a name="pkg-conf"></a>.pkgConf(key, [rootPath])
 ------------
 
 Similar to [`config()`](#config), indicates that yargs should interpret the object from the specified key in package.json
 as a configuration object.
 
-`cwd` can optionally be provided, the package.json will be read
+`rootPath` can optionally be provided, the package.json will be read
 from this location.
 
 .positional(key, opt)
