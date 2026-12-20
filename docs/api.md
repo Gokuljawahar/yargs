@@ -1623,12 +1623,11 @@ Valid `opt` keys include:
 - `requiresArg`: boolean, require the option be specified with a value, see [`requiresArg()`](#requiresArg)
 - `skipValidation`: boolean, skips validation if the option is present, see [`skipValidation()`](#skipValidation)
 - `type`: one of the following strings
-  - `'array'`: synonymous for `array: true`, see [`array()`](#array)
   - `'boolean'`: synonymous for `boolean: true`, see [`boolean()`](#boolean)
   - `'number'`: synonymous for `number: true`, see [`number()`](#number)
   - `'string'`: synonymous for `string: true`, see [`string()`](#string)
 
-  Any other `type` value is silently ignored by `.positional()`.
+  Any other `type` value (including `'array'` and `'count'`) is silently ignored by `.positional()`.
 
 .recommendCommands()
 ---------------------------
