@@ -1440,6 +1440,8 @@ Valid `opt` keys include:
 ------------
 
 Returns the `argv` object. `args` may either be a pre-processed argv array, or a raw argument string.
+If an asynchronous builder, handler, or middleware is used, a promise is returned; use
+[`.parseAsync()`](#parseAsync) to always get a promise.
 
 A `context` object can optionally be given as the second argument to `parse()`, providing a
 useful mechanism for passing state information to commands:
