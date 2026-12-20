@@ -880,7 +880,8 @@ by calling `.env(false)`, e.g. if you need to undo previous configuration.
 .epilogue(str)
 --------------
 
-A message to print at the end of the usage instructions, e.g.
+A message to print at the end of the usage instructions. `.epilog()` is an alias
+for `.epilogue()`, e.g.
 
 ```js
 import yargs from 'yargs';
