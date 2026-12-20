@@ -50,7 +50,7 @@ const argv = yargs(hideBin(process.argv)).parse();
 ```
 
 The rest of these methods below come in just before the terminating
-terminating `.parse()`.
+`.parse()`.
 
 <a name="alias"></a>.alias(key, alias)
 ------------------
