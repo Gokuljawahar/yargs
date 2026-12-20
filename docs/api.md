@@ -253,8 +253,9 @@ Apply command modules from a directory relative to the module calling this metho
 `extensions`: The types of files to look for when requiring command modules. Defaults to `['js']`.
 
 `visit`: A synchronous function called for each command module encountered. Accepts
-`commandObject`, `pathToFile`, and `filename` as arguments. Returns `commandObject`
-to include the command; any falsy value to exclude/skip it.
+`commandObject`, `pathToFile`, and `filename` as arguments. Returns a
+truthy value to include the command (the original `commandObject` is what gets
+registered, not the returned value); any falsy value to exclude/skip it.
 
 `include`: Allow list certain modules. Either a regex or callback can be provided. Return `true` from the callback to load the file.
 
