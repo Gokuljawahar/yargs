@@ -935,8 +935,8 @@ exiting and printing a failure message. This is useful if you wish to
 handle failures yourself using `try`/`catch` and [`.getHelp()`](#get-help).
 
 `fn` is called with the failure message that would have been printed, the
-`Error` instance originally thrown and yargs state when the failure
-occurred.
+`Error` instance originally thrown (if any) and yargs' internal usage
+instance (not the yargs instance itself) when the failure occurred.
 
 ```js
 import yargs from 'yargs';
