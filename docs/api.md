@@ -963,7 +963,7 @@ Allows to programmatically get completion choices for any line.
 
 `args`: An array of the words in the command line to complete.
 
-`done`: Optional callback which will be invoked with `err`, or the resulting completions.
+`done`: Optional callback `(err, completions)` which will be invoked with `err`, or the resulting completions.
 
 If no `done` callback is provided, `getCompletion` returns a promise that
 resolves with the completions.
