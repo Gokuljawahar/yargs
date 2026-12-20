@@ -181,8 +181,8 @@ simply needs to export:
 * `exports.command`: string (or array of strings) that executes this command when given on the command line, first string may contain positional args
 * `exports.aliases`: array of strings (or a single string) representing aliases of `exports.command`, positional args defined in an alias are ignored
 * `exports.describe`: string used as the description for the command in help text, use `false` for a hidden command
-* `exports.builder`: object declaring the options the command accepts, or a function accepting and returning a yargs instance
-* `exports.handler`: a function which will be passed the parsed argv.
+* `exports.builder`: (optional) object declaring the options the command accepts, or a function accepting and returning a yargs instance
+* `exports.handler`: (optional) a function which will be passed the parsed argv.
 
 ```js
 // my-module.js
