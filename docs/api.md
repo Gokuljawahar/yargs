@@ -1584,7 +1584,7 @@ Valid `opt` keys include:
 - `default`: value, set a default value for the option, see [`default()`](#default)
 - `defaultDescription`: string, use this description for the default value in help content, see [`default()`](#default)
 - `desc`/`describe`/`description`: string, the option description for help content, see [`describe()`](#describe)
-- `implies`: string or object, require certain keys to be set, see [`implies()`](#implies)
+- `implies`: string or array of strings, require certain keys to be set, see [`implies()`](#implies)
 - `normalize`: boolean, apply `path.normalize()` to the option, see [`normalize()`](#normalize)
 - `type`: one of the following strings
   - `'boolean'`: synonymous for `boolean: true`, see [`boolean()`](#boolean)
