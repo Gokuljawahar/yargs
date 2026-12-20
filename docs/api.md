@@ -355,7 +355,7 @@ or as the third argument of `.command(cmd, desc, module)`. A `module` may contai
 - `describe` (or `desc`): the command description; `false` creates a hidden command.
 - `builder`: an options object or a function, as described above.
 - `handler`: a function executed with the parsed `argv`.
-- `deprecated`: a boolean or string marking the command as deprecated.
+- `deprecated`: a boolean marking the command as deprecated.
 - `middlewares`: an array of middleware functions.
 
 ```js
