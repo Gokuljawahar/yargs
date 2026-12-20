@@ -1187,7 +1187,7 @@ _The [Microsoft Terminology Search](https://www.microsoft.com/en-us/language/Sea
 <a name="middleware"></a>.middleware(callbacks, [applyBeforeValidation], [global])
 ------------------------------------
 
-Define global middleware functions to be called first, in list order, for all cli command.
+Define middleware functions to be called first, in list order. By default (`global` is `true`) they apply to all cli commands.
 
 The `callbacks` parameter can be a function or a list of functions. Each callback gets passed a reference to argv and the yargs instance.
 
