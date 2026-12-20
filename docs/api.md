@@ -707,10 +707,7 @@ Options:
 Missing required arguments: run, path
 ```
 
-<a name="demandCommand"></a>.demandCommand([min=1], [minMsg])
-------------------------------
-
-.demandCommand([min=1], [max], [minMsg], [maxMsg])
+<a name="demandCommand"></a>.demandCommand([min=1], [max], [minMsg], [maxMsg])
 ------------------------------
 
 Demand in context of commands. You can demand a minimum and a maximum number a user can have within your program, as well as provide corresponding error messages if either of the demands is not met.
@@ -744,6 +741,8 @@ Options:
 
 You need at least one command before moving on
 ```
+
+_Note: `demandCommand()` takes positional arguments only; an options object is not supported. If `max` is not a number (for example `.demandCommand(1, 'message')`), it is treated as `minMsg` and there is no maximum._
 
 _Note: in `minMsg` and `maxMsg`, every occurrence of `$0` will be replaced
 with the observed value, and every instance of `$1` will be replaced with the
