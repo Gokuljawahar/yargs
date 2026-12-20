@@ -1235,7 +1235,7 @@ yargs(process.argv.slice(2))
     "do something with a user's home directory",
     {
       home: {
-        demand: true,
+        demandOption: true,
         string: true,
       },
     },
@@ -1418,8 +1418,8 @@ Valid `opt` keys include:
 - `count`: boolean, interpret option as a count of boolean flags, see [`count()`](#count)
 - `default`: value, set a default value for the option, see [`default()`](#default)
 - `defaultDescription`: string, use this description for the default value in help content, see [`default()`](#default)
-- `demand`/`require`/`required`: boolean or string, demand the option be given, see [`demand()`](#demand)
 - `demandOption`: boolean or string, demand the option be given, with optional error message, see [`demandOption()`](#demandOption)
+- `demand`/`require`/`required`: deprecated aliases of `demandOption`, see [`demand()`](#demand)
 - `deprecate`/`deprecated`: boolean or string, mark option as deprecated, see [`deprecateOption()`](#deprecateOption)
 - `desc`/`describe`/`description`: string, the option description for help content, see [`describe()`](#describe)
 - `global`: boolean, indicate that this key should not be [reset](#global) when a command is invoked, see [`global()`](#global)
