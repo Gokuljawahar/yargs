@@ -1181,7 +1181,7 @@ To submit a new translation for yargs:
 
 _The [Microsoft Terminology Search](https://www.microsoft.com/en-us/language/Search) can be useful for finding the correct terminology in your locale._
 
-<a name="middleware"></a>.middleware(callbacks, [applyBeforeValidation])
+<a name="middleware"></a>.middleware(callbacks, [applyBeforeValidation], [global])
 ------------------------------------
 
 Define global middleware functions to be called first, in list order, for all cli command.
@@ -1209,6 +1209,8 @@ Running myCommand!
 ```
 
 Middleware can be applied before validation by setting the second parameter to `true`. This will execute the middleware prior to validation checks, but after parsing.
+
+The optional third parameter, `global`, is a boolean that defaults to `true`.
 
 Middleware is passed two parameters `argv`, the current parsed options object,
 and `yargs` the yargs instance itself, which provides contextual information
