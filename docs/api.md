@@ -1737,10 +1737,7 @@ Specify --help for available options
 <a name="showHidden"></a>.showHidden()
 -----------------------------------------
 
-.showHidden([option | boolean])
------------------------------------------
-
-.showHidden([option, [description]])
+.showHidden([option | boolean], [description])
 -----------------------------------------
 
 Configure the `--show-hidden` option that displays the hidden keys (see [`hide()`](#hide)).
