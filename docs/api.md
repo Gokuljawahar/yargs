@@ -951,7 +951,7 @@ const argv = yargs(process.argv.slice(2))
   .parse();
 ```
 
-.getCompletion(args, done);
+<a name="get-completion"></a>.getCompletion(args, [done])
 ---------------------------
 
 Allows to programmatically get completion choices for any line.
