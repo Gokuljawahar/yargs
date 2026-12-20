@@ -537,7 +537,7 @@ In this example, our middleware will check if the `username` and `password` is p
 ```js
 const normalizeCredentials = (argv) => {
   if (!argv.username || !argv.password) {
-    const credentials = JSON.parse(fs.readSync('~/.credentials'))
+    const credentials = JSON.parse(fs.readFileSync('~/.credentials'))
     return credentials
   }
   return {}
@@ -554,7 +554,7 @@ This example is exactly the same however it loads the `username` and `password` 
 #### Middleware function
 
 ```js
-import { readFileSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
 
 const normalizeCredentials = (argv) => {
   if (!argv.username || !argv.password) {
