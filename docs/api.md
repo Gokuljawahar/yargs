@@ -195,6 +195,9 @@ const argv = await yargs(process.argv.slice(2))
   .parseAsync();
 ```
 
+Because the coercion function is asynchronous, the arguments are parsed with
+[`.parseAsync()`](#parseAsync), which returns a promise for `argv`.
+
 Optionally `.coerce()` can take an object that maps several keys to their
 respective coercion function.
 
@@ -1493,7 +1496,7 @@ operation performed in a command handler should not result in the handler return
 
 _**Note:**_ `.parse()` should only be used at the top level, not inside a command's builder function.
 
-.parseAsync([args], [context], [parseCallback])
+<a name="parseAsync"></a>.parseAsync([args], [context], [parseCallback])
 ------------
 
 Identical to `.parse()` except always returns a promise for a parsed argv
