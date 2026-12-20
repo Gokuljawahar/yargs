@@ -257,9 +257,9 @@ Apply command modules from a directory relative to the module calling this metho
 truthy value to include the command (the original `commandObject` is what gets
 registered, not the returned value); any falsy value to exclude/skip it.
 
-`include`: Allow list certain modules. Either a regex or callback can be provided. Return `true` from the callback to load the file.
+`include`: Allow list certain modules. Either a regex or callback can be provided. The regex is tested against, and the callback is called with, the file path relative to `directory`. Return `true` from the callback to load the file.
 
-`exclude`: Block list certain modules. Either a regex or callback can be provided. Return `true` from the callback to skip the file.
+`exclude`: Block list certain modules. Either a regex or callback can be provided. The regex is tested against, and the callback is called with, the file path relative to `directory`. Return `true` from the callback to skip the file.
 
 <a name="command"></a>
 .command(cmd, desc, [builder], [handler])
