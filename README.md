@@ -74,7 +74,7 @@ $ ./plunder.js --ships 12 --distance 98.7
 Retreat from the xupptumblers!
 ```
 
-> Note: `hideBin` strips the leading binary entries from the given argv array. In standard Node apps this is equivalent to `process.argv.slice(2)`, but it also takes into account variations in some environments, e.g., bundled [Electron](https://github.com/electron/electron/issues/4690) apps, where only the first entry is removed.
+> Note: `hideBin` strips the leading binary entries from the given argv array. In standard Node apps this is equivalent to `process.argv.slice(2)`, but it detects bundled [Electron](https://github.com/electron/electron/issues/4690) apps (where `process.argv` has no separate script entry) and removes only the first entry in that case. Unbundled Electron apps behave like standard Node apps.
 
 ### Complex Example
 
