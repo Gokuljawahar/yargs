@@ -1181,7 +1181,7 @@ _The [Microsoft Terminology Search](https://www.microsoft.com/en-us/language/Sea
 
 Define global middleware functions to be called first, in list order, for all cli command.
 
-The `callbacks` parameter can be a function or a list of functions. Each callback gets passed a reference to argv.
+The `callbacks` parameter can be a function or a list of functions. Each callback gets passed a reference to argv and the yargs instance.
 
 ```js
 import yargs from 'yargs';
