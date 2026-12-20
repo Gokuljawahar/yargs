@@ -70,8 +70,8 @@ yargs().command('get <username|email> [password]', 'fetch a user by username or 
   .parse(hideBin(process.argv));
 ```
 
-In this way, both `argv.username` and `argv.email` would be populated with the
-same value when the command is executed.
+Note that aliases are only used for help and usage output; `argv.username` and
+`argv.email` are not both populated automatically.
 
 #### Variadic Positional Arguments
 
