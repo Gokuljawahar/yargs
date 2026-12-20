@@ -1590,6 +1590,7 @@ Valid `opt` keys include:
 - `implies`: string or array of strings, require certain keys to be set, see [`implies()`](#implies)
 - `normalize`: boolean, apply `path.normalize()` to the option, see [`normalize()`](#normalize)
 - `type`: one of the following strings
+  - `'array'`: synonymous for `array: true`, see [`array()`](#array)
   - `'boolean'`: synonymous for `boolean: true`, see [`boolean()`](#boolean)
   - `'number'`: synonymous for `number: true`, see [`number()`](#number)
   - `'string'`: synonymous for `string: true`, see [`string()`](#string)
