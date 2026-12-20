@@ -1349,7 +1349,7 @@ const argv = yargs(process.argv.slice(2))
 <a name="option"></a>.option(key, [opt])
 -----------------
 
-An alias of [`.options()`](#options); `key` may be a string or an object mapping option names to `opt` objects. It accepts the same `opt` keys, including `group`, `hidden`, `nargs`, `normalize` and `requiresArg`.
+`.options()` is an alias of `.option()` (it delegates to it); `key` may be a string or an object mapping option names to `opt` objects. It accepts the same `opt` keys, including `group`, `hidden`, `nargs`, `normalize` and `requiresArg`.
 
 <a name="options"></a>.options(key, [opt])
 ------------------
