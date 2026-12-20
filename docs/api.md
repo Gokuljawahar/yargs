@@ -112,8 +112,8 @@ returns any non-truthy value, Yargs will show the thrown error and usage
 information. Yargs will then exit, unless [`.exitProcess()`](#exitprocess) was
 used to prevent Yargs from exiting after a failed check.
 
-`global` indicates whether `check()` should be enabled both
-at the top-level and for each sub-command.
+`global` is an optional boolean, defaulting to `true`, that indicates whether
+`check()` should be enabled both at the top-level and for each sub-command.
 
 ```js
 import yargs from 'yargs';
