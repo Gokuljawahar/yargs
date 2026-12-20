@@ -1215,10 +1215,10 @@ The optional second parameter, `applyBeforeValidation`, is a boolean that defaul
 
 The optional third parameter, `global`, is a boolean that defaults to `true`. When `false`, the middleware is dropped when yargs resets its state (for example when entering a command), rather than being applied to every command.
 
-Middleware is passed two parameters `argv`, the current parsed options object,
-and `yargs` the yargs instance itself, which provides contextual information
-about the current state of parsing. Any object (or promise of an object) returned
-by a middleware is merged into `argv`.
+Each middleware is a function that is passed two parameters: `argv`, the current
+parsed options object, and `yargs`, the yargs instance itself, which provides
+contextual information about the current state of parsing. Any object (or promise
+of an object) returned by a middleware is merged into `argv`.
 
 A modified `argv` object will ultimately be what is passed to a command's
 handler function.
