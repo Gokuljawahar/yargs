@@ -1583,7 +1583,7 @@ Valid `opt` keys include:
 
 - `alias`: string or array of strings, see [`alias()`](#alias)
 - `choices`: value or array of values, limit valid option arguments to a predefined set, see [`choices()`](#choices)
-- `conflicts`: string or object, require certain keys not to be set, see [`conflicts()`](#conflicts)
+- `conflicts`: string or array of strings, require certain keys not to be set, see [`conflicts()`](#conflicts)
 - `default`: value, set a default value for the option, see [`default()`](#default)
 - `defaultDescription`: string, use this description for the default value in help content, see [`default()`](#default)
 - `desc`/`describe`/`description`: string, the option description for help content, see [`describe()`](#describe)
