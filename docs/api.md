@@ -245,9 +245,9 @@ Apply command modules from a directory relative to the module calling this metho
 `opts` is an options object (optional). The following options are valid:
 
 `recurse`: Look for command modules in all subdirectories and apply them as a flattened
-(non-hierarchical) list.
+(non-hierarchical) list. Defaults to `false`.
 
-`extensions`: The types of files to look for when requiring command modules.
+`extensions`: The types of files to look for when requiring command modules. Defaults to `['js']`.
 
 `visit`: A synchronous function called for each command module encountered. Accepts
 `commandObject`, `pathToFile`, and `filename` as arguments. Returns `commandObject`
