@@ -1423,7 +1423,7 @@ Valid `opt` keys include:
 - `global`: boolean, indicate that this key should not be [reset](#global) when a command is invoked, see [`global()`](#global)
 - `group`: string, when displaying usage instructions place the option under an alternative group heading, see [`group()`](#group)
 - `hidden`: boolean, don't display option in help output, see [`hide()`](#hide)
-- `implies`: string or array of strings, require certain keys to be set, see [`implies()`](#implies)
+- `implies`: string, number or array, require certain keys (or positional arguments) to be set, see [`implies()`](#implies)
 - `nargs`: number, specify how many arguments should be consumed for the option, see [`nargs()`](#nargs)
 - `normalize`: boolean, apply `path.normalize()` to the option, see [`normalize()`](#normalize)
 - `number`: boolean, interpret option as a number, [`number()`](#number)
