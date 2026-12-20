@@ -1346,7 +1346,7 @@ export class YargsInstance {
     return this;
   }
   showVersion(
-    level: 'error' | 'log' | ((message: string) => void)
+    level?: 'error' | 'log' | ((message: string) => void)
   ): YargsInstance {
     argsert('[string|function]', [level], arguments.length);
     this.#usage.showVersion(level);
