@@ -595,13 +595,14 @@ yargs().pkgConf('nyc');
 
 Where `nyc-babel-config` is a package that exports configuration in its index.
 
-<a name="conflicts"></a>.conflicts(x, y)
+<a name="conflicts"></a>.conflicts(x, [y])
 ----------------------------------------------
 
 Given the key `x` is set, the key `y` must not be set. `y` can either be a single
 string or an array of argument names that `x` conflicts with.
 
-Optionally `.conflicts()` can accept an object specifying multiple conflicting keys.
+Alternatively, `x` can be an object mapping each key to a string or array of
+strings it conflicts with; in this form `y` is omitted.
 
 <a name="count"></a>.count(key)
 ------------
