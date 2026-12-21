@@ -984,7 +984,7 @@ const argv = yargs(process.argv.slice(2))
 <a name="get-completion"></a>.getCompletion(args, [done])
 ---------------------------
 
-Allows to programmatically get completion choices for any line. This is a method of the yargs instance.
+Allows to programmatically get completion choices for any line. This is a method of the yargs instance, which delegates to the completion logic.
 
 `args`: An array of the words in the command line to complete.
 
