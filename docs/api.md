@@ -949,16 +949,6 @@ _**Note:**_ `.exitProcess(false)` should not be used when [`.command()`](#comman
 is called with a handler returning a promise, as it would lead to a duplicated
 error message when this promise rejects
 
-<a name="exit"></a>.exit(code, err)
----------
-
-Manually indicate that the program should exit, and provide context about why we
-wanted to exit. The process is only exited if `.exitProcess()` is enabled (the
-default); `err` (optional, a string or `YError`) is recorded either way.
-`.exit()` takes only these two parameters; it does not accept a `yargs`
-argument. Yargs calls this method internally, e.g.
-after showing help, version or a failure message.
-
 <a name="fail"></a>.fail(fn | boolean)
 ---------
 
