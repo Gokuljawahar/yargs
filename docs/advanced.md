@@ -209,7 +209,8 @@ You then register the module like so:
 ```js
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers';
-yargs().command(require('my-module'))
+import myModule from 'my-module';
+yargs().command(myModule)
   .help()
   .parse(hideBin(process.argv));
 ```
@@ -219,7 +220,8 @@ Or if the module does not export `command` and `describe` (or if you just want t
 ```js
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers';
-yargs().command('get <source> [proxy]', 'make a get HTTP request', require('my-module'))
+import myModule from 'my-module';
+yargs().command('get <source> [proxy]', 'make a get HTTP request', myModule)
   .help()
   .parse(hideBin(process.argv));
 ```
@@ -230,9 +232,10 @@ If you want to test a command in its entirety you can test it like this:
 
 ```js
 import yargs from 'yargs';
+import myCommandModule from './my-command-module.js';
 it("returns help output", async () => {
   // Initialize parser using the command module
-  const parser = yargs().command(require('./my-command-module')).help();
+  const parser = yargs().command(myCommandModule).help();
 
   // Run the command module with --help as argument
   const output = await new Promise((resolve) => {
