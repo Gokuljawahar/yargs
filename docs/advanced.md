@@ -176,7 +176,7 @@ starting up the web app
 ### Providing a Command Module
 
 For complicated commands you can pull the logic into a module. A module
-simply needs to export:
+simply needs to export the following members (CommonJS `exports.command = ...` or ESM `export const command = ...`, both work):
 
 * `exports.command`: string (or array of strings) that executes this command when given on the command line, first string may contain positional args
 * `exports.aliases`: array of strings (or a single string) representing aliases of `exports.command`, positional args defined in an alias are ignored
