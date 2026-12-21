@@ -535,8 +535,8 @@ An optional `description` can be provided to customize the config (`key`) option
 in the usage string.
 
 An optional `parseFn` can be used to provide a custom parser. The parsing
-function must be synchronous, and should return an object containing
-key value pairs or an error. This example parses the file as JSON
+function receives the config file path (`configPath`), must be synchronous,
+and should return an object containing key value pairs or an `Error`. This example parses the file as JSON
 whatever the filename:
 
 ```js
