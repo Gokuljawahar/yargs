@@ -1346,7 +1346,7 @@ This parses as:
 
 `{ _: [], token: '-my-token', '$0': 'node test' }`
 
-Optionally `.nargs()` can take an object of `key`/`narg` pairs.
+Optionally `.nargs()` can take an object of `key`/`count` pairs.
 
 <a name="normalize"></a>.normalize(key)
 ---------------
