@@ -397,6 +397,12 @@ the function declares.
 If invoked without parameters, `.completion()` will make `completion` the command to output
 the completion script.
 
+Internally, `completion(yargs, usage, command, shim)` (exported from
+`lib/completion.ts` for backwards compatibility) constructs the completion
+instance, where `command` is the `CommandInstance` used to look up registered
+commands when generating completions. Most applications should use the
+`.completion()` method instead.
+
 To enable bash/zsh completions, you can either:
 
 1. Concat the generated script to your
