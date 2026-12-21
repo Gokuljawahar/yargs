@@ -288,7 +288,7 @@ can either move your module to a different directory or use the `exclude` or
 
     A synchronous function called for each command module encountered. Accepts
     `commandObject`, `pathToFile`, and `filename` as arguments. Returns
-    a truthy value to include the command (the original `commandObject` is what
+    a truthy value to include the command (the `commandObject` passed to `visit` is what
     gets registered, not the returned value); any falsy value to exclude/skip it.
 
 - `include`: RegExp or function
