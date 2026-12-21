@@ -1239,6 +1239,12 @@ of an object) returned by a middleware is merged into `argv`.
 A modified `argv` object will ultimately be what is passed to a command's
 handler function.
 
+Middleware registered through a command module's `middlewares` array is always
+applied after validation (`applyBeforeValidation` is `false`). The `mutates`
+flag is internal: it is set only for middleware yargs registers for
+[`.coerce()`](#coerce), which runs once and before validation, and it cannot be
+set through `.middleware()`.
+
 ```js
 // populating home directory from an environment variable.
 import yargs from 'yargs';
