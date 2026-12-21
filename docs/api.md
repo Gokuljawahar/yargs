@@ -261,7 +261,7 @@ registered, not the returned value); any falsy value to exclude/skip it.
 
 `exclude`: Block list certain modules. Either a regex or callback can be provided. The regex is tested against, and the callback is called with, the file path relative to `directory`. Return `true` from the callback to skip the file.
 
-Command modules may export `command`, `aliases`, `describe`, `builder`, `handler`, and `deprecated` (a boolean marking the command as deprecated). See [`.command(module)`](#command).
+Command modules may export `command`, `aliases`, `describe`, `builder`, `handler`, `deprecated` (a boolean marking the command as deprecated), and `middlewares` (an array of middleware functions). See [`.command(module)`](#command).
 
 <a name="command"></a>
 .command(cmd, desc, [builder], [handler])
